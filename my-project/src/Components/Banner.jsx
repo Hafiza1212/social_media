@@ -30,7 +30,7 @@ const Banner = () => {
 </div>
     
      </div>
-<div className="bg-white rounded-bl-[15px]
+<div className="bg-white flex gap-[200px] rounded-bl-[15px] 
 rounded-br-[15px]   ">
 
 <div className="one flex pl-[65px] pt-[65px] pb-[22px] ">
@@ -75,13 +75,13 @@ rounded-br-[15px]   ">
 <p className='text-center text-[#AFB0C0]'>www.abm.com</p>
 
 </div>
-
-<div className="flex gap-4 pl-[905px] -mt-[55px] pb-[22px]">
+<div className=" absolute ml-[300px] float-end">
+<div className="flex gap-4 pl-[405px]  mt-[65px] pb-[22px]">
 <img src={Facebook}/>
 <img src={Insta}/>
 <img src={Twitter}/>
 <img src={Youtube}/>
-
+</div>
 
 
 </div>

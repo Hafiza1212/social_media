@@ -32,7 +32,7 @@ const Slider = () => {
 
 </div>
 
-<div className="one flex pl-[65px] pt-[65px] pb-[22px] ">
+<div className="one flex pt-[65px] pb-[22px] ">
                     <div className="">
                         <h1 className='font-bold font-poppins '>930</h1>
                         <p className='text-[#AFB0C0]'>Friends</p>

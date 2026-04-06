@@ -20,10 +20,10 @@ const Mernian_Market_Body = () => {
 <li>Gadget</li>
 <li>Gaming</li>
 </ul>
-<div className=" grid grid-cols-4">
-<div className="Card relative w-[280px] pt-[30px] ">
+<div className=" grid lg:grid-cols-4 gap-7 ">
+<div className="Card relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -32,13 +32,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -47,9 +43,13 @@ const Mernian_Market_Body = () => {
 
 </div>
 
-<div className="Card2 relative w-[280px] pt-[30px] ">
+
+
+</div>
+
+<div className="Card2 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -58,13 +58,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -73,9 +69,13 @@ const Mernian_Market_Body = () => {
 
 </div>
 
-<div className="Card3 relative w-[280px] pt-[30px] ">
+
+
+</div>
+
+<div className="Card3 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -84,13 +84,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -100,9 +96,13 @@ const Mernian_Market_Body = () => {
 </div>
 
 
-<div className="Card4 relative w-[280px] pt-[30px] ">
+
+</div>
+
+
+<div className="Card4 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -111,13 +111,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -125,9 +121,13 @@ const Mernian_Market_Body = () => {
 
 
 </div>
-<div className="Card5 relative w-[280px] pt-[30px] ">
+
+
+
+</div>
+<div className="Card5 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -136,13 +136,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -151,9 +147,13 @@ const Mernian_Market_Body = () => {
 
 </div>
 
-<div className="Card6 relative w-[280px] pt-[30px] ">
+
+
+</div>
+
+<div className="Card6 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -162,13 +162,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -177,9 +173,14 @@ const Mernian_Market_Body = () => {
 
 </div>
 
-<div className="Card relative w-[280px] pt-[30px] ">
+
+
+</div>
+
+
+<div className="Card7 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -188,13 +189,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -203,9 +200,14 @@ const Mernian_Market_Body = () => {
 
 </div>
 
-<div className="Card2 relative w-[280px] pt-[30px] ">
+
+
+</div>
+
+
+<div className="Card8 relative w-full pt-[30px] ">
 <div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
+    <div className="absolute pl-[140px] pt-[160px]">
 <button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
 </div>
 </div>
@@ -214,113 +216,9 @@ const Mernian_Market_Body = () => {
 <p className='pb-[13px] pt-[9px]'>Laptop</p>
 <u className='text-gray-400 mt-[13px]'>Full Screen View </u>
 <div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
+<button className='bg-[#615DFA] whitespace-nowrap text-white px-[20px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
 
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
-
-
-</div>
-
-
-
-</div>
-
-<div className="Card3 relative w-[280px] pt-[30px] ">
-<div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
-<button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
-</div>
-</div>
-<div className="two ">
-<h1 className='font-bold pt-[26px]'>Intel Pentium G6400 10th Gen Special Deal PC</h1>
-<p className='pb-[13px] pt-[9px]'>Laptop</p>
-<u className='text-gray-400 mt-[13px]'>Full Screen View </u>
-<div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
-
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
-
-
-</div>
-
-
-
-</div>
-
-
-<div className="Card4 relative w-[280px] pt-[30px] ">
-<div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
-<button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
-</div>
-</div>
-<div className="two ">
-<h1 className='font-bold pt-[26px]'>Intel Pentium G6400 10th Gen Special Deal PC</h1>
-<p className='pb-[13px] pt-[9px]'>Laptop</p>
-<u className='text-gray-400 mt-[13px]'>Full Screen View </u>
-<div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
-
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
-
-
-</div>
-
-
-
-</div>
-<div className="Card5 relative w-[280px] pt-[30px] ">
-<div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
-<button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
-</div>
-</div>
-<div className="two ">
-<h1 className='font-bold pt-[26px]'>Intel Pentium G6400 10th Gen Special Deal PC</h1>
-<p className='pb-[13px] pt-[9px]'>Laptop</p>
-<u className='text-gray-400 mt-[13px]'>Full Screen View </u>
-<div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
-
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
-
-
-</div>
-
-
-
-</div>
-
-
-
-</div>
-
-<div className="Card6 relative w-[280px] pt-[30px] ">
-<div className="one h-[180px] rounded-tl-[10px] rounded-tr-[10px] bg-[#615DFA]">
-    <div className="absolute pl-[200px] pt-[160px]">
-<button className='text-[#615DFA]   bg-white py-[10px] px-[20px] rounded-2xl'>$12</button>
-</div>
-</div>
-<div className="two ">
-<h1 className='font-bold pt-[26px]'>Intel Pentium G6400 10th Gen Special Deal PC</h1>
-<p className='pb-[13px] pt-[9px]'>Laptop</p>
-<u className='text-gray-400 mt-[13px]'>Full Screen View </u>
-<div className="flex pt-[26px]">
-<button className='bg-[#615DFA] whitespace-nowrap text-white px-[30px] py-[9px] rounded-bl-[15px]'>Add To Cart</button>
-
-<button className='bg-[#23D2E2] text-white px-[43px] py-[11px] rounded-br-[15px]'>Wishlist</button>
+<button className='bg-[#23D2E2] text-white px-[20px] py-[11px] rounded-br-[15px]'>Wishlist</button>
 
 
 </div>
@@ -337,12 +235,10 @@ const Mernian_Market_Body = () => {
 
 
 
-
-
 </div>
 
 
-    </div>
+ </div>   
   )
 }
 

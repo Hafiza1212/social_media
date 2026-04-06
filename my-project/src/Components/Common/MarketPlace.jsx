@@ -12,7 +12,7 @@ const MarketPlace = () => {
 <NavBar/>
 <div className="flex">
 <Slider/>
-<div className="w-[75%]">
+<div className="w-[78%]">
 <Mernian_Market_header/>
 <Mernian_Market_Body/>
 

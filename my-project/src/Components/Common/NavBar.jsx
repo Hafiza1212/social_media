@@ -44,7 +44,7 @@ const NavBar = () => {
 
             </div>
 
-            <div className="four gap-[33px] flex ml-[271px]">
+            <div className="four gap-[33px] flex ml-[171px]">
                 <img  src={Line}/>
                  <img className='object-contain' src={Cart}/>
         <img className='object-contain' src={Sms}/>

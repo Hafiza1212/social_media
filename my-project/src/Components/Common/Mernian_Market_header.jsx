@@ -1,5 +1,5 @@
 import React from 'react'
-import Store from '../../Images/store 1.png'
+import Store from '../../Images/storee.png'
 const Mernian_Market_header = () => {
   return (
     <div className='mt-[36px] ml-[30px]  rounded-[14px] bg-[#615DFA]'>

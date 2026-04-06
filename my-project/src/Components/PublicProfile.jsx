@@ -12,30 +12,32 @@ const PublicProfile = () => {
   return (
     <div className='bg-[#F5F5F5]'>
    <NavBar/>
-   <div className="flex ">
+   <div className="flex" >
    
       <Slider/>
   
-    <div className="w-[75%]">
-      <div className="">
-        <Banner/>
-      </div>
+    
+      <div className="w-[75%]">
+        <div>
+        <Banner />
+        </div>
+    
       <div className="flex mt-5 gap-5">
-        <div className="w-[30%]">
+        <div className=" w-[30%] ">
           <About_me/>
           <Photos/>
           <Videos/>
 
         </div>
-        <div className="w-[55%]">
+        <div className="w-[55%]  ">
           <Body/>
           <BodyPartTwo/>
            <BodyPartThree/>       
         </div>
       </div>
     </div>
-   </div>
-
+   
+</div>
 </div>
 
     
